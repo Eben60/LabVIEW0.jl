@@ -1,6 +1,8 @@
 # LabVIEW0.jl
 Calling Julia functions from LabVIEW (TM) using [ZeroMQ](https://zeromq.org/).
 
+**:warning: This package is semi-abandoned, as the author is not using it and currently has no LabVIEW on any computer.**
+
 Two ways of data exchange between LV client and Julia server are supported:
 
 ## JSON
